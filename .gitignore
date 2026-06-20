@@ -1,0 +1,12 @@
+.env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore downloaded folders (the script creates folders based on playlist titles)
+*/
+!yt_downloader.py
+!README.md
+!requirements.txt
+!.gitignore
